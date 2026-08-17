@@ -48,6 +48,8 @@ extern "C" {
 #endif
 #endif
 
+#define osal_mkdirp glide_osal_mkdirp
+
 // Returns 1 if name contains path to a directory, 0 otherwise
 EXPORT int CALL osal_is_directory(const wchar_t* name);
 // Returns 1 if name contains an absolute path, 0 otherwise. Path validity not tested.
@@ -70,4 +72,3 @@ EXPORT void CALL osal_search_dir_close(void * dir_handle);
 #endif
 
 #endif /* #define OSAL_FILES_H */
-
